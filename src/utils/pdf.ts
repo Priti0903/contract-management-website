@@ -22,11 +22,9 @@ export function exportContractPDF(contract: Contract) {
 
   // ===== COLORS =====
   const TEAL = "#0F766E"
-  const GOLD = "#D4AF37"
   const TEXT = "#1F2933"
   const MUTED = "#6B7280"
-  const BORDER = "#E5E7EB"
-  const SOFT_BG = "#FAF7F3"
+
 
   let y = 20
 
@@ -65,15 +63,16 @@ export function exportContractPDF(contract: Contract) {
 
   y += 10
 
-  // ===== STATUS BADGE =====
-  let statusColor: any = [180, 180, 180]
-  if (contract.status === "SIGNED") statusColor = [16, 185, 129]
-  if (contract.status === "LOCKED") statusColor = [15, 118, 110]
-  if (contract.status === "APPROVED") statusColor = [250, 204, 21]
-  if (contract.status === "SENT") statusColor = [99, 102, 241]
-  if (contract.status === "REVOKED") statusColor = [239, 68, 68]
+let statusColor: [number, number, number] = [180, 180, 180]
 
-  doc.setFillColor(...statusColor)
+if (contract.status === "SIGNED") statusColor = [16, 185, 129]
+if (contract.status === "LOCKED") statusColor = [15, 118, 110]
+if (contract.status === "APPROVED") statusColor = [250, 204, 21]
+if (contract.status === "SENT") statusColor = [99, 102, 241]
+if (contract.status === "REVOKED") statusColor = [239, 68, 68]
+
+doc.setFillColor(statusColor[0], statusColor[1], statusColor[2])
+git 
   doc.roundedRect(80, y - 6, 50, 10, 4, 4, "F")
 
   doc.setFontSize(10)

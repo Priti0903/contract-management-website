@@ -1,4 +1,3 @@
-import React from "react"
 import type { ContractStatus } from "../models/Contract"
 
 const steps: ContractStatus[] = [

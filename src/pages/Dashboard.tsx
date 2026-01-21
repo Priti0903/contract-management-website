@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react"
+import { useEffect, useState } from "react"
 import type { Contract } from "../models/Contract"
 import { nextStatuses } from "../utils/lifecycle"
 import { Link } from "react-router-dom"

@@ -1,4 +1,4 @@
-import React, { useState } from "react"
+import { useState } from "react"
 import { v4 as uuid } from "uuid"
 import type { Field, FieldType } from "../models/Field"
 import BlueprintCanvas from "../components/BlueprintCanvas"

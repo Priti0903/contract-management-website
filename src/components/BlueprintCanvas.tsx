@@ -1,4 +1,3 @@
-import React from "react"
 import type { Field } from "../models/Field"
 
 export default function BlueprintCanvas({
