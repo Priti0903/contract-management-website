@@ -8,11 +8,8 @@ This application allows users to design reusable contract blueprints, generate c
 
 ## 🔹 Live Demo
 
-(After deployment)
+https://contract-management-website-mu.vercel.app/
 
-```
-https://contract-management.vercel.app
-```
 
 ---
 
@@ -164,7 +161,7 @@ src/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/contract-management.git
+git clone https://github.com/Priti0903/contract-management.git
 cd contract-management
 ```
 
