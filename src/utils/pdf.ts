@@ -1,4 +1,4 @@
-import jsPDF from "jspdf"
+import { jsPDF } from "jspdf"
 import type { Contract } from "../models/Contract"
 
 function formatLabel(type: string) {

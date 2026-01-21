@@ -1,9 +1,7 @@
-export type FieldType = 'text' | 'date' | 'signature' | 'checkbox';
-
-export interface Field {
-  id: string;
-  type: FieldType;
-  label: string;
-  position: { x: number; y: number };
-  value?: string | boolean;
+export type Field = {
+  id: string
+  type: "text" | "date" | "signature" | "checkbox"
+  label: string
+  position: { x: number; y: number }
+  value?: string | boolean
 }
