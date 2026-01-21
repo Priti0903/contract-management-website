@@ -49,13 +49,13 @@ export function exportContractPDF(contract: Contract) {
 
   y += 16
 
-  // Divider
+
   doc.setDrawColor(200, 200, 200)
   doc.line(20, y, 190, y)
 
   y += 12
 
-  // ===== CONTRACT TITLE =====
+
   doc.setFont("helvetica", "bold")
   doc.setFontSize(22)
   doc.setTextColor(TEXT)
@@ -72,7 +72,7 @@ if (contract.status === "SENT") statusColor = [99, 102, 241]
 if (contract.status === "REVOKED") statusColor = [239, 68, 68]
 
 doc.setFillColor(statusColor[0], statusColor[1], statusColor[2])
-git 
+
   doc.roundedRect(80, y - 6, 50, 10, 4, 4, "F")
 
   doc.setFontSize(10)
